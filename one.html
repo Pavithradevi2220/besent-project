@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Page</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background-color:#bfe8f3;
+}
+.main-section{
+    background-color:#cfeff7;
+    padding:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info">
+  <div class="container-fluid">
+    <a class="navbar-brand">Brand</a>
+
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item"><a class="nav-link">Home</a></li>
+      <li class="nav-item"><a class="nav-link">Products</a></li>
+      <li class="nav-item"><a class="nav-link">Services</a></li>
+      <li class="nav-item"><a class="nav-link">Contact</a></li>
+      <li class="nav-item"><a class="nav-link">Disabled</a></li>
+    </ul>
+
+    <form class="d-flex">
+      <input class="form-control me-2" type="search" placeholder="Search">
+      <button class="btn btn-light">Search</button>
+    </form>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="container-fluid main-section">
+<div class="row">
+
+<!-- LEFT FORM -->
+<div class="col-md-6">
+
+<div class="mb-3">
+<label class="form-label">Name</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+<div class="form-text">We'll never share your email with anyone else.</div>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Phone</label>
+<input type="text" class="form-control">
+</div>
+
+<button class="btn btn-primary">Submit</button>
+
+</div>
+
+<!-- RIGHT TABLE -->
+<div class="col-md-6">
+
+<table class="table mt-4 mt-md-0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Google.com</td>
+<td>123</td>
+<td>Twitter</td>
+</tr>
+
+<tr>
+<td>Example</td>
+<td>456</td>
+<td>Gmail</td>
+</tr>
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

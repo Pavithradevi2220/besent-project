@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <!-- <h1>bootstrap page</h1>
+    <button type="button" class="btn btn-primary">Primary</button>
+    <button type="button" class="btn btn-secondary">Secondary</button> -->
+
+    <section>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Brand</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./Products/products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/services.html">Services</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Contacts
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Phone</a></li>
+                                <li><a class="dropdown-item" href="#">Email</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                   
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <section>
+
+
+        <div class="container-fluid" style="background-color:rgb(137, 195, 228);">
+            <div class="container mt-3 mb-5">
+            </div>
+            <div class="row">
+                <!-- Form Section -->
+                 
+                <div class="col-md-6">
+                    <form id="FormData">
+                        <div class="mb-3">
+                            <label for="exampleInputName" class="form-label">FullName</label>
+                            <input type="text" class="form-control" id="Name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="Email"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPhine" class="form-label">Phone</label>
+                            <input type="number" class="form-control" id="Phone">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="Password">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputConfirmPassword1" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="ConfirmPassword">
+                        </div>
+                        
+                        
+                        <button type="button" class="btn btn-warning" onclick="ValidateForm()">Submit</button>
+                        <button type="button" class="btn btn-warning" onclick="Updateuser()">Update</button>
+                    </form>
+                
+                    <div id="message">
+
+                    </div>
+                    <!-- <span style="color:red;">Name is required</span> -->
+                </div> 
+            
+                <br>
+
+                <!-- Table Section -->
+                <div class="col-md-6">
+                    <table class="table">
+                        <thead>
+                            <tr class="table-primary">
+                                <th scope="col">FullName</th>
+                                <th scope="col">Email id</th>
+                                <th scope="col">Phone</th>
+                                <th scope="col">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="TableData">
+                            
+                            <!-- <tr>
+                                <th>Pavithra</th>
+                                <td >Pavi@gmail.com</td>
+                                <td>132432543</td>
+                        
+                                <td> -->
+                                    <!-- <button type="submit" class="btn btn-primary" onclick="ValidateForm()">edit</button>
+                                    <button type="submit" class="btn btn-primary">delete</button> -->
+                                <!-- </td>
+                            </tr> -->
+                            <!-- <tr>
+                                <th >Jacob</th>
+                                <td>Jacob@gmail.com</td>
+                                <td>23425345</td>
+                                <td> -->
+                                    <!-- <button type="submit" class="btn btn-primary" onclick="ValidateForm()">edit</button>
+                                    <button type="submit" class="btn btn-primary">delete</button>
+                                </td> -->
+                                
+                                
+                            <!-- </tr> --> 
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        
+        <!-- <div class="row">
+            <div class="col-4" style="background-color:rgb(190, 137, 228);">
+                col-12
+            </div>
+            <div class="col-4" style="background-color:rgb(228, 137, 189);">
+                col-12
+            </div>
+            <div class="col-4" style="background-color:rgb(173, 228, 137);">
+                col-12
+            </div>
+        </div> -->
+
+
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script>
+         //document.write("Hello World"); 
+        // document.getElementById("demo").innerHTML='hello Javascript';
+
+        "use strict"
+        
+
+/*
+GIVEN THE ARRAY [120,45,75,10,90] arrage the number from high to lowest
+        let arrayA=[120,45,75,10,90]
+        arrayA.sort((a,b)=> b-a);
+        console.log(arrayA)
+
+//two array contain student name 
+//section A=["Ali","sara","john"]
+//section b=["Paul","ayesha","david"]
+//combine both array into single 
+        let sectionA=["Ali","sara","john"]
+        let sectionB=["Paul","ayesha","david"]
+        let combined=sectionA.concat(sectionB);
+        console.log(combined);
+
+//given the array [5,10,15,20] return new array where each number is doubled.
+        let arrayB=[5,10,15,20]
+        let newArray=arrayB.map(num => num**2);
+        console.log(newArray)
+
+
+//4.give the list of names ["john","sara","david","ayesha"] return the firsst name that start with the letterA
+
+        let Names= ["john","sara","david","ayesha"]
+        let result = Names.find(Name => Name.startsWith("a"));
+        console.log(result);
+
+     
+//5.from the list [12,45,60,30,80,25] rreturn only the numbers greater than 50
+        let list=[12,45,60,30,80,25]
+        let greaterNumber=list.filter(num=>num>10)
+        console.log(greaterNumber)
+
+//6.given the array [10,20,30,40,50] remove the second and third element ,insert 60 and 70 in their place
+let arr = [10,20,30,40,50];
+
+arr.splice(1,2,60,70);
+
+console.log(arr);
+//7.given the list of usernames["johns","sara_d ev","admin","alex99"] check whether the usernsme admin exist in their list
+let usernames = ["johns","sara_dev","admin","alex99"];
+
+let results = usernames.includes("admin");
+
+console.log(results); 
+
+//8.given the array [3,8,11,20,17,24] return a new array containing only even number.
+let numbers1= [3,8,11,20,17,24];
+
+let evenNumbers = numbers1.filter(num => num % 2 === 0);
+
+console.log(evenNumbers);
+
+//9.given the list of numbers[40,60,120,90,150] return the index of first number thst is greater than 100
+let nums = [40,60,120,90,150];
+
+let index = nums.findIndex(num => num > 100);
+
+console.log(index);
+
+//10.given the array of product price[100,250,400,150] createca new array where 10% of tax is added to each array
+
+
+ let array=[100,250,400,150];
+ let res = array.filter()
+
+ //11.*/
+
+
+
+
+   
+
+    </script>
+    <script>
+
+        let number=/[0-9]/
+        console.log(number.test("1234567890"))
+        console.log(number.test("1234567890abc"))
+        console.log(("abc"))
+
+        let Password=/[a-z]/
+        console.log(Password.test("1234567890"))
+        console.log(Password.test("ABC"))
+        console.log(Password.test("abc"))
+
+        
+    </script>
+    <script>
+
+        function ValidateForm(){
+            let name = document.getElementById("Name").value
+            console.log(name)
+            let email = document.getElementById("Email").value
+            let phone = document.getElementById("Phone").value
+            let password = document.getElementById("Password").value
+            let confirmPassword = document.getElementById("ConfirmPassword").value
+         
+            if (name==""){
+                document.getElementById("message").innerHTML ='<span style="color:red;">Name is required</span>'
+                return false
+            }
+            else if (email==""){
+               document.getElementById("message").innerHTML ='<span style="color:red;">email is required</span>'
+
+                return false
+        
+            }
+
+            else if (phone==""){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">phone is required</span>'
+                return false
+            }
+            else if (password==""){
+
+               document.getElementById("message").innerHTML ='<span style="color:red;">Password is required</span>'
+                return false
+            }
+            else if (password.length<8){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">Password imust be at least 8 characters long</span>'
+                 return false
+             }
+            
+             else if (!/[A-Z]/.test(password)){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">Password imust be at least one uppercase letter</span>'
+                 return false
+             }
+
+             else if (!/[a-z]/.test(password)){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">Password must be at least one lowercase letter</span>'
+                 return false
+             }
+
+             else if (!/[!@#$%^*()-+/]/.test(password)){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">Password imust be at least one special character</span>'
+                 return false
+             }
+             else if (!/[0-9]/.test(password)){
+
+                document.getElementById("message").innerHTML ='<span style="color:red;">Password imust be at least one digit</span>'
+                 return false
+             }
+
+            else if (confirmPassword==""){
+
+               document.getElementById("message").innerHTML ='<span style="color:red;">Confirm Password is required</span>'
+                return false
+            }
+            else if(password != confirmPassword){
+                document.getElementById("message").innerHTML ='<span style="color:red;">Confirm Password is doesnt match</span>'
+                return false
+            }
+           
+            else{
+                document.getElementById("message").innerHTML ='<span style="color:green;">form submitted Successfully</span>'
+               
+                DisplayData(name,email,phone)
+                ClearForm();
+            }
+        }
+
+       let users=[]
+
+        function DisplayData(name,email,phone){
+            if(name && email && phone){
+            users.push({
+                
+                FullName: name,
+                Email:email,
+                Phone:phone,
+
+            });
+        }
+            console.log(users)
+            var rows="";
+            for( var i=0;i<users.length;i++){
+                rows +=  "<tr>" +
+                "<td>" + users[i].FullName + "</td>" +
+                "<td>" + users[i].Email + "</td>" +
+                "<td>" + users[i].Phone + "</td>" +
+                "<td><div class='d-flex gap-2'>" +
+                "<button class='btn btn-primary' onclick='EditUser("+i+")'>Edit</button>" +
+                "<button class='btn btn-danger' onclick='DeleteUser("+i+")'>Delete</button>" +
+                "</div></td>" +
+                "</tr>";
+    
+            }
+            document.getElementById("TableData").innerHTML = rows;
+        }
+
+        /*numbers=[1,2,3,4,5]
+        for (i=0; i<numbers.length;i++){
+            console.log(numbers[i])
+        }*/ 
+        let editindex=-1;
+
+
+        function EditUser(i){
+            editindex=i
+            document.getElementById("Name").value =users[i].FullName
+            document.getElementById("Email").value =users[i].Email
+            document.getElementById("Phone").value =users[i].Phone
+        }
+
+
+        function Updateuser(){
+            users[editindex].FullName=document.getElementById("Name").value
+            users[editindex].Email =document.getElementById("Email").value
+            users[editindex].Phone =document.getElementById("Phone").value
+            DisplayData();
+            ClearForm();
+        }
+
+        function DeleteUser(i){
+            users.splice(i,1);
+            DisplayData();
+        }
+        
+
+
+        function ClearForm(){
+            document.getElementById("FormData").reset()
+        }
+    </script>
+    <script>
+        setTimeout(function(){
+            console.log("TIme message after 5 sec")
+        },5000);
+
+        /* setInterval (function(){
+            console.log("message after every 5 sec")
+
+        },5000); */
+
+        var date= new Date()
+        //console.log(date)
+
+        var actual_time = date.toLocaleTimeString()
+       // console.log(actual_time)
+
+         setInterval(function(){
+            var date= new Date()
+            var actual_time = date.toLocaleTimeString()
+            console.log(actual_time)
+            document.getElementById("message").innerHTML = actual_time
+
+         },1000);
+
+         console.log("user logged in")
+         console.log("user accessed dashboard")
+         console.log("user logged out")
+
+         setTimeout(function(){
+            console.log("user logged in")
+            setTimeout(function(){
+                console.log("user accessed dashboard")
+    
+             
+                setTimeout(function(){
+                    console.log("user logged out")
+                },3000)
+    
+             },3000)
+
+
+         },3000)
+
+         let newpromise = new Promise(function(resolved,rejected){
+            let promisecondition = true;
+            if(promisecondition){
+                resolved("Resolved Successfully")
+            }else{
+                rejected("Rejected")
+            }
+         })
+
+         newpromise
+         .then(function(success_message){
+            console.log(success_message)
+
+         })
+         .catch(function(error_messsage){
+            console.log(error_messsage)
+         })
+
+         async function userloggedout(){
+            await new Promise(function(resolved,rejected){
+                setTimeout(function(){
+                    resolved("User logged out.")
+                },3000)
+            })
+         }
+
+         async function userloggedIn(){
+            await new Promise(function(resolved,rejected){
+                setTimeout(function(){
+                    resolved("User logged in.")
+                },3000)
+                
+            })
+            
+            .then(function(success_message){
+               console.log(success)
+            })
+         }
+         userloggedIn()
+
+         async function userloggedOut(){
+            await new Promise(function(resolved,rejected){
+                setTimeout(function(){
+                    resolved("User logged out.")
+                },3000)
+               
+        
+            })
+            
+         }
+
+         function useraccesseddashboard(){
+            return new Promise(function(resolved,rejected){
+                setTimeout(function(){
+                    console.log("user accessed the dashboard")
+                    resolved()
+                },3000)
+            })
+         }
+         
+         async function FetchUserData(){
+            let result= await fetch("https://jsonplaceholder.typicode.com/users")
+            console.log("Raw API name",result)
+            let date =await result 
+            console.log("Json covered data",date)
+            let userdata= data.mao(functon(user) {
+                return{
+                    Name:user.name,
+                }
+            })
+            console.log("user Data", userdata)
+         }
+
+         FetchUserData();
+
+         
+
+        
+         
+
+         
+    </script>
+    
+
+        
+   
+
+
+</body>
+
+</html>
